@@ -1,5 +1,66 @@
 [
   {
+    "id": "proj-1795247571322",
+    "slug": "the-ancient-portal",
+    "title": "The Ancient Portal",
+    "category": "3d",
+    "description": "A cinematic 3D environment featuring an ancient, abandoned ruin and a mysterious glowing portal. Created to explore atmospheric storytelling, environment design, and cinematic lighting.",
+    "content": "Concept & Direction\nDesigned a cinematic fantasy environment featuring ancient ruins, mysterious architecture, and a glowing energy portal.\n\nEnvironment Design\nCreated detailed surroundings with rocky structures, weathered pillars, and atmospheric landscape elements.\n\nLighting & Atmosphere\nUsed cinematic lighting, blue energy effects, depth of field, and environmental composition to establish a mysterious mood.\n\n3D Workflow\nDeveloped the environment and assets using Autodesk Maya and brought the scene to life in Unreal Engine.",
+    "client": "Personal Project",
+    "year": "2025",
+    "role": "Creative Director",
+    "tools": [
+      "Autodesk Maya",
+      "Unreal Engine 5"
+    ],
+    "thumbnail_url": "/portfolio/3d/monolith-titanium.svg",
+    "video_preview_url": "/api/video?path=uploads/3d/1795247127679_Assians_Cred_60fps.mp4",
+    "hero_media_url": "/api/video?path=uploads/3d/1795247127679_Assians_Cred_60fps.mp4",
+    "hero_media_type": "video",
+    "featured": true,
+    "show_in_hero": true,
+    "hero_order": 16,
+    "published": true,
+    "sort_order": 16,
+    "media_items": [],
+    "created_at": "2026-11-21T07:52:51.321Z",
+    "updated_at": "2026-11-21T08:04:10.450Z"
+  },
+  {
+    "id": "proj-1795247009458",
+    "slug": "3d-environment-design-japanese-temple",
+    "title": "3D Environment Design - Japanese Temple",
+    "category": "3d",
+    "description": "A cinematic 3D environment inspired by traditional Japanese architecture and peaceful forest landscapes. Designed to capture the beauty of nature through detailed modelling, atmospheric lighting, and immersive visuals.",
+    "content": "### Concept & Inspiration\nInspired by traditional Japanese temples and serene woodland environments.\n\n### 3D Modelling\nDetailed architectural and environmental modelling in Autodesk Maya.\n\n### Environment & Lighting\nCreated realistic forest surroundings and cinematic lighting in Unreal Engine 5.\n\n### Final Visualization\nA cinematic environment walkthrough showcasing the complete 3D scene.\n\n### Specifications\n- **Software:** Maya, Unreal Engine 5\n- **Category:** 3D Environment Design\n- **Style:** Cinematic Realism",
+    "client": "Personal Project",
+    "year": "2025",
+    "role": "Creative Director",
+    "tools": [
+      "Autodesk Maya",
+      "Unreal Engine 5"
+    ],
+    "thumbnail_url": "/uploads/3d/1795246811474_Render_01.png",
+    "hero_media_url": "/uploads/3d/1795246811474_Render_01.png",
+    "hero_media_type": "image",
+    "featured": true,
+    "show_in_hero": true,
+    "hero_order": 15,
+    "published": true,
+    "sort_order": 15,
+    "media_items": [
+      {
+        "id": "media-1795247002083-0",
+        "url": "/api/video?path=uploads/3d/1795247001998_Japanese_Temple_Video_Horizontal.mp4",
+        "type": "video",
+        "caption": "Japanese Temple Video_Horizontal",
+        "sort_order": 1
+      }
+    ],
+    "created_at": "2026-11-21T07:43:29.457Z",
+    "updated_at": "2026-11-21T07:43:29.457Z"
+  },
+  {
     "id": "proj-1794823707901",
     "slug": "japanese-temple-cinematic-environment",
     "title": "JAPANESE TEMPLE — CINEMATIC ENVIRONMENT",
@@ -126,15 +187,15 @@
         "sort_order": 5
       },
       {
-        "id": "media-1794821182565-0",
-        "url": "/api/video?path=uploads/video/1794821182481_Goppo_Mir_Er_Thek_BTS.mp4",
+        "id": "media-1795247839643-0",
+        "url": "/api/video?path=uploads/video/1795247839608_Goppo_Mir_Er_Thek_Video_Edit.mp4",
         "type": "video",
-        "caption": "Goppo Mir Er Thek_BTS",
+        "caption": "Goppo Mir Er Thek Video Edit",
         "sort_order": 6
       }
     ],
     "created_at": "2026-11-05T12:30:09.309Z",
-    "updated_at": "2026-11-16T09:26:25.830Z"
+    "updated_at": "2026-11-21T07:57:22.209Z"
   },
   {
     "id": "proj-1793881418976",
