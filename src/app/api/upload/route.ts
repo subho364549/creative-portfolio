@@ -87,14 +87,26 @@ export async function POST(request: NextRequest) {
       }
     }
 
-    // 2. Local File System Storage: Save permanently in public/uploads/<category>/
-    const targetDir = path.join(process.cwd(), 'public', 'uploads', category);
+    // 2. Check if running on read-only serverless environment (Netlify/Vercel) without Supabase
+    if (process.env.NETLIFY || process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME) {
+      return NextResponse.json(
+        {
+          error:
+            'Cloud hosting uses a read-only file system. Configure Supabase Storage environment variables for live uploads, or upload locally and push to GitHub.',
+        },
+        { status: 400 }
+      );
+    }
+
+    // 3. Local File System Storage: Save permanently in public/uploads/<category>/
+    const safeCategory = category.replace(/[^a-zA-Z0-9_-]/g, '') || 'general';
+    const targetDir = [process.cwd(), 'public', 'uploads', safeCategory].join(path.sep);
     await mkdir(targetDir, { recursive: true });
 
-    const filePath = path.join(targetDir, cleanName);
+    const filePath = [targetDir, cleanName].join(path.sep);
     await writeFile(filePath, buffer);
 
-    const publicUrl = `/uploads/${category}/${cleanName}`;
+    const publicUrl = `/uploads/${safeCategory}/${cleanName}`;
 
     return NextResponse.json({
       success: true,

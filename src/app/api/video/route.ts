@@ -14,10 +14,19 @@ export async function GET(request: NextRequest) {
   const cleanPath = path.replace(/^\/+/, '').replace(/\.\.\//g, '');
   const githubLfsUrl = `https://media.githubusercontent.com/media/subho364549/creative-portfolio/main/public/${cleanPath}`;
 
+  const MAX_CHUNK_BYTES = 3 * 1024 * 1024; // 3MB chunks keep Netlify/Vercel responses fast & under limits
   const range = request.headers.get('range');
   const headers: Record<string, string> = {};
   if (range) {
-    headers['Range'] = range;
+    const match = /^bytes=(\d+)-(\d*)$/i.exec(range.trim());
+    if (match) {
+      const start = Number(match[1]);
+      const requestedEnd = match[2] ? Number(match[2]) : start + MAX_CHUNK_BYTES - 1;
+      const cappedEnd = Math.min(requestedEnd, start + MAX_CHUNK_BYTES - 1);
+      headers['Range'] = `bytes=${start}-${cappedEnd}`;
+    } else {
+      headers['Range'] = range;
+    }
   }
 
   try {

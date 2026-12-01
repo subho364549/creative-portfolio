@@ -1,6 +1,16 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  experimental: {
+    outputFileTracingExcludes: {
+      '*': [
+        'public/uploads/**/*',
+        './public/uploads/**/*',
+        'public/portfolio/**/*',
+        './public/portfolio/**/*',
+      ],
+    },
+  },
   images: {
     remotePatterns: [
       {
