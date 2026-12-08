@@ -194,10 +194,17 @@ export const INITIAL_PROJECTS: Project[] = [
         "type": "video",
         "caption": "Goppo Mir Er Thek Video Edit",
         "sort_order": 6
+      },
+      {
+        "id": "media-1796710100540-0",
+        "url": "/api/video?path=uploads/video/1796710100371_All_Cities_Bags.mp4",
+        "type": "video",
+        "caption": "All Cities Bags",
+        "sort_order": 7
       }
     ],
     "created_at": "2026-11-05T12:30:09.309Z",
-    "updated_at": "2026-11-21T07:57:22.209Z"
+    "updated_at": "2026-12-08T06:08:38.022Z"
   },
   {
     "id": "proj-1793881418976",
