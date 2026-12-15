@@ -64,21 +64,20 @@ export const INITIAL_PROJECTS: Project[] = [
   },
   {
     "id": "proj-1794823707901",
-    "slug": "japanese-temple-cinematic-environment",
-    "title": "JAPANESE TEMPLE — CINEMATIC ENVIRONMENT",
+    "slug": "shiva-the-eternal-stillness",
+    "title": "Shiva — The Eternal Stillness",
     "category": "3d",
-    "description": "A cinematic 3D environment inspired by traditional Japanese shrine architecture, surrounded by a peaceful forest atmosphere. This project focuses on recreating the beauty of Japanese architecture through detailed environmental design, natural lighting, realistic materials, and cinematic camera movements.",
-    "content": "The scene is presented through multiple cinematic camera perspectives, highlighting the relationship between traditional architecture and its natural surroundings. Warm sunlight filtering through the trees, realistic environmental textures, and carefully composed camera movements help establish a calm and immersive atmosphere.",
+    "description": "A cinematic 3D environment featuring Lord Shiva in a peaceful mountain landscape. Created in Unreal Engine, this project combines natural scenery, golden-hour lighting, and cinematic camera movements to create a divine atmosphere.",
+    "content": "PROJECT OVERVIEW\nA cinematic 3D environment inspired by Lord Shiva.\n\nENVIRONMENT\n- Mountains, lake and trees\n- Shiva statue composition\n\n LIGHTING\n- Golden-hour lighting\n- Natural shadows and reflections\n\n CINEMATOGRAPHY\n- Wide and close-up shots\n- Cinematic camera movements\n\n SOFTWARE & SPECS\n- Software: Unreal Engine\n- Category: 3D Environment",
     "client": "Personal Project",
-    "year": "2025",
+    "year": "2024",
     "role": "Creative Director",
     "tools": [
-      "Unreal Engine 5",
-      "Maya"
+      "Unreal Engine 5"
     ],
-    "thumbnail_url": "/uploads/3d/1794823791128_Render_01.png",
-    "video_preview_url": "/api/video?path=uploads/3d/1794821708952_Japanese_Temple_Video_Horizontal.mp4",
-    "hero_media_url": "/uploads/3d/1794823791128_Render_01.png",
+    "thumbnail_url": "/uploads/3d/1796713510881_Thumbnail.png",
+    "video_preview_url": "/api/video?path=uploads/3d/1796711603928_Shiv.mp4",
+    "hero_media_url": "/uploads/3d/1796713510881_Thumbnail.png",
     "hero_media_type": "image",
     "featured": false,
     "show_in_hero": true,
@@ -87,15 +86,15 @@ export const INITIAL_PROJECTS: Project[] = [
     "sort_order": 14,
     "media_items": [
       {
-        "id": "media-1794823630980-0",
-        "url": "/api/video?path=uploads/3d/1794823630897_Japanese_Temple_Video_Horizontal.mp4",
+        "id": "media-1796711594878-0",
+        "url": "/api/video?path=uploads/3d/1796711594841_Shiv.mp4",
         "type": "video",
-        "caption": "Japanese Temple Video_Horizontal",
-        "sort_order": 1
+        "caption": "Shiv",
+        "sort_order": 2
       }
     ],
     "created_at": "2026-11-16T10:08:27.899Z",
-    "updated_at": "2026-11-16T10:09:53.756Z"
+    "updated_at": "2026-12-08T07:05:18.899Z"
   },
   {
     "id": "proj-1793882349535",
@@ -914,9 +913,8 @@ export const INITIAL_PROJECTS: Project[] = [
     "year": "2023",
     "role": "Houdini FX Artist",
     "tools": [
-      "Houdini",
-      "Mantra",
-      "Nuke"
+      "Maya",
+      "Substance Painter"
     ],
     "thumbnail_url": "/uploads/3d/1793874335651_subhojit-das-auto-new.jpg",
     "hero_media_url": "/uploads/3d/1793874335651_subhojit-das-auto-new.jpg",
@@ -956,6 +954,6 @@ export const INITIAL_PROJECTS: Project[] = [
       }
     ],
     "created_at": "2025-03-10T15:45:00Z",
-    "updated_at": "2026-11-16T09:19:26.868Z"
+    "updated_at": "2026-12-08T06:32:53.850Z"
   }
 ];
