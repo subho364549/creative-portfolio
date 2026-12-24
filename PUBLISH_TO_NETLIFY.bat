@@ -34,7 +34,7 @@ git commit -m "Publish new portfolio uploads to Netlify"
 
 echo.
 echo [4/4] Uploading to GitHub (Netlify will auto-deploy in 1-2 minutes)...
-git -c http.postBuffer=524288000 push origin main
+git -c http.version=HTTP/1.1 -c http.postBuffer=524288000 push origin main
 if %errorlevel% neq 0 (
     echo [ERROR] Push failed. Check your internet connection and try again.
     pause

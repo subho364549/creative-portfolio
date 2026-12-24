@@ -16,17 +16,25 @@ export const INITIAL_PROJECTS: Project[] = [
       "Unreal Engine 5"
     ],
     "thumbnail_url": "/portfolio/3d/monolith-titanium.svg",
-    "video_preview_url": "/api/video?path=uploads/3d/1795247127679_Assians_Cred_60fps.mp4",
-    "hero_media_url": "/api/video?path=uploads/3d/1795247127679_Assians_Cred_60fps.mp4",
+    "video_preview_url": "/api/video?path=uploads/3d/1798099226003_Assians_Cred_60Fps.mp4",
+    "hero_media_url": "/api/video?path=uploads/3d/1798099226003_Assians_Cred_60Fps.mp4",
     "hero_media_type": "video",
     "featured": true,
     "show_in_hero": true,
     "hero_order": 16,
     "published": true,
     "sort_order": 16,
-    "media_items": [],
+    "media_items": [
+      {
+        "id": "media-1798099233566-0",
+        "url": "/api/video?path=uploads/3d/1798099233551_Assians_Cred_60Fps.mp4",
+        "type": "video",
+        "caption": "Assians Cred 60Fps",
+        "sort_order": 1
+      }
+    ],
     "created_at": "2026-11-21T07:52:51.321Z",
-    "updated_at": "2026-11-21T08:04:10.450Z"
+    "updated_at": "2026-12-24T08:00:40.963Z"
   },
   {
     "id": "proj-1795247009458",
@@ -153,57 +161,57 @@ export const INITIAL_PROJECTS: Project[] = [
     "sort_order": 13,
     "media_items": [
       {
-        "id": "media-1793881784304-0",
-        "url": "/api/video?path=uploads/video/1793881784239_How_to_buy_LK.mp4",
+        "id": "media-1797408635871-0",
+        "url": "/api/video?path=uploads/video/1797408635842_All_Cities_Bags.mp4",
         "type": "video",
-        "caption": "How to buy LK",
-        "sort_order": 1
+        "caption": "All Cities Bags",
+        "sort_order": 7
       },
       {
-        "id": "media-1793881790365-0",
-        "url": "/api/video?path=uploads/video/1793881790267_Tabilo_Spoga_Gafa.mp4",
+        "id": "media-1797408645003-0",
+        "url": "/api/video?path=uploads/video/1797408644980_Goppo_Mir_Er_Thek_Video_Edit.mp4",
         "type": "video",
-        "caption": "Tabilo Spoga Gafa",
+        "caption": "Goppo Mir Er Thek Video Edit",
         "sort_order": 2
       },
       {
-        "id": "media-1793881792383-0",
-        "url": "/api/video?path=uploads/video/1793881792314_Anneswa_Infinique.mp4",
+        "id": "media-1797408649973-0",
+        "url": "/api/video?path=uploads/video/1797408649949_Tabilo_Spoga_Gafa.mp4",
         "type": "video",
-        "caption": "Anneswa Infinique",
+        "caption": "Tabilo Spoga Gafa",
         "sort_order": 3
       },
       {
-        "id": "media-1793881795153-0",
-        "url": "/api/video?path=uploads/video/1793881795086_Souparna_Video.mp4",
+        "id": "media-1797408650047-1",
+        "url": "/api/video?path=uploads/video/1797408650031_Lamikraft_With_Rajdip.mp4",
         "type": "video",
-        "caption": "Souparna Video",
+        "caption": "Lamikraft With Rajdip",
         "sort_order": 4
       },
       {
-        "id": "media-1793881798609-0",
-        "url": "/api/video?path=uploads/video/1793881798522_Lamikraft_With_Rajdip.mp4",
+        "id": "media-1797408650110-2",
+        "url": "/api/video?path=uploads/video/1797408650101_How_To_Buy_Lk.mp4",
         "type": "video",
-        "caption": "Lamikraft With Rajdip",
+        "caption": "How To Buy Lk",
         "sort_order": 5
       },
       {
-        "id": "media-1795247839643-0",
-        "url": "/api/video?path=uploads/video/1795247839608_Goppo_Mir_Er_Thek_Video_Edit.mp4",
+        "id": "media-1797408650193-3",
+        "url": "/api/video?path=uploads/video/1797408650172_Souparna_Video.mp4",
         "type": "video",
-        "caption": "Goppo Mir Er Thek Video Edit",
+        "caption": "Souparna Video",
         "sort_order": 6
       },
       {
-        "id": "media-1796710100540-0",
-        "url": "/api/video?path=uploads/video/1796710100371_All_Cities_Bags.mp4",
+        "id": "media-1797408650292-4",
+        "url": "/api/video?path=uploads/video/1797408650274_Anneswa_Infinique.mp4",
         "type": "video",
-        "caption": "All Cities Bags",
+        "caption": "Anneswa Infinique",
         "sort_order": 7
       }
     ],
     "created_at": "2026-11-05T12:30:09.309Z",
-    "updated_at": "2026-12-08T06:08:38.022Z"
+    "updated_at": "2026-12-16T08:11:19.896Z"
   },
   {
     "id": "proj-1793881418976",
@@ -260,13 +268,6 @@ export const INITIAL_PROJECTS: Project[] = [
         "sort_order": 4
       },
       {
-        "id": "media-1793880524893-0",
-        "url": "/api/video?path=uploads/video/1793880524802_LK_D2C_Comparison_60fps.mp4",
-        "type": "video",
-        "caption": "LK_D2C_Comparison_60fps",
-        "sort_order": 5
-      },
-      {
         "id": "media-1793880548210-0",
         "url": "/api/video?path=uploads/video/1793880548177_Har_Diwali_wohi_Boring_Gifts.mp4",
         "type": "video",
@@ -286,13 +287,6 @@ export const INITIAL_PROJECTS: Project[] = [
         "type": "video",
         "caption": "From kitchen pass to guest table",
         "sort_order": 8
-      },
-      {
-        "id": "media-1793880605976-0",
-        "url": "/api/video?path=uploads/video/1793880605915_24hr_Comparison_between_Wood_and_LK.mp4",
-        "type": "video",
-        "caption": "24hr Comparison between Wood and LK",
-        "sort_order": 9
       },
       {
         "id": "media-1793880652833-0",
@@ -342,10 +336,24 @@ export const INITIAL_PROJECTS: Project[] = [
         "type": "video",
         "caption": "Crown Banner Video",
         "sort_order": 16
+      },
+      {
+        "id": "media-1798098931679-0",
+        "url": "/api/video?path=uploads/video/1798098931645_24Hr_Comparison_Between_Wood_And_Lk_Low.mp4",
+        "type": "video",
+        "caption": "24Hr Comparison Between Wood And Lk_Low",
+        "sort_order": 16
+      },
+      {
+        "id": "media-1798099012220-0",
+        "url": "/api/video?path=uploads/video/1798099012203_Lk_D2c_Comparison_60Fps_Low.mp4",
+        "type": "video",
+        "caption": "Lk D2c Comparison 60Fps_Low",
+        "sort_order": 17
       }
     ],
     "created_at": "2026-11-05T12:23:38.973Z",
-    "updated_at": "2026-11-16T09:23:41.703Z"
+    "updated_at": "2026-12-24T07:57:20.567Z"
   },
   {
     "id": "proj-1793876879024",
@@ -579,15 +587,15 @@ export const INITIAL_PROJECTS: Project[] = [
         "sort_order": 2
       },
       {
-        "id": "media-1793875835438-0",
-        "url": "/api/video?path=uploads/3d/1793875835398_Suzume_Video.mp4",
+        "id": "media-1798099256347-0",
+        "url": "/api/video?path=uploads/3d/1798099256309_Suzume_Video.mp4",
         "type": "video",
         "caption": "Suzume Video",
         "sort_order": 3
       }
     ],
     "created_at": "2026-11-05T10:32:19.630Z",
-    "updated_at": "2026-11-16T09:19:43.035Z"
+    "updated_at": "2026-12-24T08:00:57.502Z"
   },
   {
     "id": "proj-01",
